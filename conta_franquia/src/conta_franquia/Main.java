@@ -8,6 +8,7 @@ package conta_franquia;
 	Locale.setDefault(Locale.US);
 	Scanner sc = new Scanner(System.in);
 	
+	System.out.println("Quantos minutos você usou?");
 	int minutos = sc.nextInt();
 	
 	double conta = 50.0;
